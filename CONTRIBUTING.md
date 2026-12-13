@@ -3,7 +3,7 @@
 需要 Node 20 或更新。没有 npm 依赖，克隆完直接跑测试：
 
 ```bash
-node --test "test/*.test.mjs"
+node --test test/parse.test.mjs test/lint.test.mjs
 ```
 
 ## 改哪里

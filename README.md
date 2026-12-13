@@ -127,7 +127,7 @@ if (!ok) console.table(findings);
 ## 开发
 
 ```bash
-node --test "test/*.test.mjs"
+node --test test/parse.test.mjs test/lint.test.mjs
 ```
 
 49 个测试，覆盖时间解析、指令翻译、分段取值域、排程估算，以及对着 `examples/swap-remake.md` 逐条破坏规则验证 lint。CI 在 Ubuntu / Windows / macOS 上跑 Node 20、22、24。

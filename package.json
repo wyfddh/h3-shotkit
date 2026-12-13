@@ -21,7 +21,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test \"test/*.test.mjs\"",
+    "test": "node --test test/parse.test.mjs test/lint.test.mjs",
     "lint:example": "node bin/h3shot.mjs lint examples/swap-remake.md"
   },
   "files": [

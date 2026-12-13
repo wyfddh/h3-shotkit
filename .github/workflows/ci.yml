@@ -19,6 +19,6 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - name: Run tests
-        run: node --test "test/*.test.mjs"
+        run: node --test test/parse.test.mjs test/lint.test.mjs
       - name: Lint the bundled example
         run: node bin/h3shot.mjs lint examples/swap-remake.md

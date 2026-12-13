@@ -7,7 +7,8 @@ import { lint } from '../src/lint.mjs';
 import { normalize, normalizeDiff } from '../src/normalize.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const GOOD = readFileSync(join(HERE, '..', 'examples', 'swap-remake.md'), 'utf8');
+// Windows checkout 是 CRLF，先压成 LF，否则下面的 replace 匹配不上
+const GOOD = readFileSync(join(HERE, '..', 'examples', 'swap-remake.md'), 'utf8').replace(/\r\n/g, '\n');
 
 const rules = (text, level) =>
   lint(text).findings.filter((f) => f.level === level).map((f) => f.rule);
