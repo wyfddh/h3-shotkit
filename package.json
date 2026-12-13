@@ -1,0 +1,34 @@
+{
+  "name": "h3-shotkit",
+  "version": "0.1.0",
+  "description": "MiniMax H3 (Ref2VA) 分镜 md 的解析、校验与规范化。零依赖 CLI。",
+  "keywords": [
+    "minimax",
+    "h3",
+    "ref2va",
+    "comfyui",
+    "video",
+    "storyboard",
+    "prompt",
+    "linter"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "h3shot": "bin/h3shot.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "lint:example": "node bin/h3shot.mjs lint examples/swap-remake.md"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,28 @@
+name: Rule request
+description: 提议新增或修改一条检查规则
+labels: [enhancement]
+body:
+  - type: textarea
+    id: rule
+    attributes:
+      label: 想检查什么
+      description: 哪条格式规则，写错了节点会怎样
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 正反例
+      description: 一段该报错的、一段该放过的
+      render: markdown
+    validations:
+      required: false
+  - type: dropdown
+    id: level
+    attributes:
+      label: 应该是 error 还是 warn
+      options:
+        - error（节点会报错或读不到）
+        - warn（能跑，但大概率不是你想要的）
+    validations:
+      required: true
